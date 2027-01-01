@@ -1,8 +1,4 @@
-print("Hello from Android!")
-
-name = "Abdul Hammad"
-device = "Android + Termux"
-
-print("Developer:", name)
-print("Environment:", device)
-print("GitHub integration: Ready!")
+print("Hello Abdul Hammad!")
+print("Python is running on Android.")
+print("Operating environment: Termux")
+print("GitHub SSH: Connected")
